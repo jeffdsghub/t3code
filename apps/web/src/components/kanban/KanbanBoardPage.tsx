@@ -38,6 +38,7 @@ import {
   WorkspaceBreadcrumbItem,
   WorkspaceBreadcrumbText,
 } from "../WorkspaceBreadcrumb";
+import { RunningSubagentsWidget } from "../subagents/RunningSubagentsWidget";
 import { WorkspacePageHeader } from "../WorkspacePageHeader";
 import {
   AGENT_COLOR_PALETTE,
@@ -350,6 +351,7 @@ export function KanbanBoardPage() {
         </div>
 
         <div className="flex shrink-0 items-center gap-2">
+          <RunningSubagentsWidget variant="header" />
           <Button variant="outline" size="sm" onClick={() => setRulesOpen(true)}>
             <TerminalIcon />
             <span>Agent Rules</span>
